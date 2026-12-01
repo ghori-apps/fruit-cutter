@@ -1,0 +1,8 @@
+{
+  "ENV": "prod",
+  "ADMOB_BANNER_ID": "ca-app-pub-REPLACE_WITH_YOUR_PUB_ID/REPLACE_BANNER_ID",
+  "ADMOB_INTERSTITIAL_ID": "ca-app-pub-REPLACE_WITH_YOUR_PUB_ID/REPLACE_INTERSTITIAL_ID",
+  "PRIVACY_URL": "https://bladeforgestudio.com/privacy.html",
+  "TERMS_URL": "https://bladeforgestudio.com/terms.html",
+  "SUPPORT_URL": "https://bladeforgestudio.com/support.html"
+}

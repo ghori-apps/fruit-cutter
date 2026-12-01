@@ -609,13 +609,14 @@ class GameController extends ChangeNotifier {
     storageService.addCoins(levelData!.coinReward);
 
     audioManager.playLevelWin();
+    AdService.onActionCompleted(triggerFrequency: 4);
     notifyListeners();
   }
 
   void _handleGameOver() {
     if (state == GameState.gameOver) return;
     state = GameState.gameOver;
-    AdService.showInterstitialAd();
+    AdService.onActionCompleted(triggerFrequency: 3);
 
     if (mode == GameMode.arcade) {
       storageService.saveArcadeHighScore(score);

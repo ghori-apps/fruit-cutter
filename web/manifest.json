@@ -1,11 +1,11 @@
 {
-    "name": "fruit_cutter_flutter",
-    "short_name": "fruit_cutter_flutter",
+    "name": "Fruit Cutter: Dojo Slice",
+    "short_name": "Fruit Cutter",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#120E18",
+    "theme_color": "#FF6D00",
+    "description": "Fast, juicy katana fruit-slicing arcade game with Adventure, Arcade & Zen modes.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

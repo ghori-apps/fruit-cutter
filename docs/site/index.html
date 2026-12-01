@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fruit Cutter: Dojo Slice — Fast Arcade Slicing &amp; Zen Action Game</title>
+  <meta name="title" content="Fruit Cutter: Dojo Slice — Fast Arcade Slicing &amp; Zen Action Game">
+  <meta name="description" content="Swipe to slice juicy fruits, dodge bombs, and trigger Freeze, Frenzy &amp; Double Score combos! Infinite Adventure levels, 60s Arcade Frenzy &amp; Zen Mode — 100% offline.">
+  <meta name="keywords" content="fruit cutter, slice fruit game, arcade fruit game, katana slash, offline arcade game, zen fruit game, combo slice">
+  <meta name="author" content="BladeForge Studio">
+  <meta name="theme-color" content="#FF6D00">
+  <link rel="canonical" href="https://bladeforgestudio.com">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bladeforgestudio.com/">
+  <meta property="og:title" content="Fruit Cutter: Dojo Slice — Fast Arcade Slicing &amp; Zen Action Game">
+  <meta property="og:description" content="Swipe to slice juicy fruits! Infinite Adventure levels, 60s Arcade Frenzy, Zen Dojo, 6 custom blades &amp; 5 dojo themes. Play offline with zero energy timers.">
+  <meta property="og:image" content="https://bladeforgestudio.com/assets/feature_graphic_1024x500.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Fruit Cutter: Dojo Slice — Fast Arcade Slicing &amp; Zen Action Game">
+  <meta property="twitter:description" content="Swipe to slice juicy fruits! Infinite Adventure levels, 60s Arcade Frenzy &amp; Zen Dojo — playable 100% offline.">
+
+  <!-- Schema.org Structured Data for Google Search SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Fruit Cutter: Dojo Slice",
+    "operatingSystem": "Android, iOS",
+    "applicationCategory": "GameApplication",
+    "genre": "Arcade",
+    "offers": {
+      "@type": "Offer",
+      "price": "0.00",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "BladeForge Studio",
+      "url": "https://bladeforgestudio.com"
+    },
+    "description": "Fast, juicy katana fruit-slicing arcade game featuring Adventure levels, 60s Arcade Frenzy, relaxing Zen mode, 6 glowing blades, and 5 scenic dojo boards."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #120E18;
+      --card: #1E1728;
+      --ink: #F8FAFC;
+      --muted: #94A3B8;
+      --border: #33264A;
+      --gold: #FFD700;
+      --orange: #FF6D00;
+      --red: #FF1744;
+      --cyan: #00E5FF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(30, 23, 40, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
+    }
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--gold);
+      font-weight: 900;
+      font-size: 1.35rem;
+      text-decoration: none;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 600;
+    }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      max-width: 1040px;
+      margin: 4rem auto 2.5rem;
+      padding: 0 1.5rem;
+      text-align: center;
+    }
+    .pill {
+      display: inline-block;
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      background: rgba(255, 109, 0, 0.16);
+      border: 1px solid rgba(255, 215, 0, 0.35);
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+      font-weight: 900;
+      margin: 0 0 1rem;
+      line-height: 1.1;
+      background: linear-gradient(90deg, var(--gold), var(--orange), var(--red));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 2rem;
+      color: var(--muted);
+      font-size: 1.18rem;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-block;
+      padding: 0.9rem 2rem;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--orange), var(--red));
+      color: #fff;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(255, 109, 0, 0.35);
+    }
+    .btn-secondary {
+      display: inline-block;
+      padding: 0.9rem 2rem;
+      border-radius: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .banner-box {
+      max-width: 960px;
+      margin: 2.5rem auto 4rem;
+      padding: 0 1.5rem;
+    }
+    .banner-box img {
+      width: 100%;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+      display: block;
+    }
+    .grid {
+      max-width: 1040px;
+      margin: 0 auto 5rem;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.8rem;
+    }
+    .card h3 {
+      color: var(--gold);
+      margin: 0 0 0.6rem;
+      font-size: 1.25rem;
+    }
+    .card p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.98rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--card);
+      text-align: center;
+      padding: 2.75rem 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: var(--ink);
+      margin: 0 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a href="index.html" class="brand">🍉 Fruit Cutter: Dojo Slice</a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="pill">Arcade • Zen • Infinite Levels</div>
+      <h1>Swipe Fast. Slice Clean. Master the Dojo.</h1>
+      <p>Sharpen your katana and launch into crisp, juicy fruit-slicing action! Chain multi-fruit combos, trigger Freeze &amp; Frenzy power-ups, and unlock legendary blades — 100% free &amp; offline.</p>
+      <div class="cta-row">
+        <a href="https://play.google.com/store/apps/details?id=com.bladeforge.fruitcutter" class="btn-primary">Get it on Google Play</a>
+        <a href="#features" class="btn-secondary">Explore Features</a>
+      </div>
+    </section>
+
+    <section class="banner-box">
+      <img src="../store/assets/feature_graphic_1024x500.png" alt="Fruit Cutter: Dojo Slice Feature Banner" width="1024" height="500">
+    </section>
+
+    <section class="grid" id="features">
+      <div class="card">
+        <h3>⚔️ Infinite Adventure Levels</h3>
+        <p>Progress through endless curated targets with stars, bonus coins, and rising fruit-slicing intensity.</p>
+      </div>
+      <div class="card">
+        <h3>⚡ 60s Arcade Frenzy</h3>
+        <p>Race the clock while slicing Freeze Bananas, 2X Dragon Fruits, and Frenzy Melons for massive combo bursts.</p>
+      </div>
+      <div class="card">
+        <h3>🧘 Zen Master Flow</h3>
+        <p>Zero hazards or distractions — pure, relaxing fruit-slicing meditation with smooth 60 FPS blade trails.</p>
+      </div>
+      <div class="card">
+        <h3>🗡️ 6 Blades &amp; 5 Dojo Themes</h3>
+        <p>Unlock Inferno Flame, Cyber Laser, Frostbite Edge, Golden Dragon, and Cyberpunk &amp; Magma Forge boards.</p>
+      </div>
+      <div class="card">
+        <h3>✈️ Play Anywhere Offline</h3>
+        <p>No energy timers, no account login, and zero Wi-Fi needed. Jump straight into slicing in under 2 seconds.</p>
+      </div>
+      <div class="card">
+        <h3>🎯 Crisp Haptics &amp; Audio</h3>
+        <p>Every juicy slash rings with satisfying audio feedback and tuned tactile vibrations.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 BladeForge Studio. All rights reserved.</p>
+    <p>
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="terms.html">Terms of Service</a> ·
+      <a href="support.html">Support &amp; FAQ</a> ·
+      <a href="app-ads.txt">app-ads.txt</a>
+    </p>
+  </footer>
+</body>
+</html>

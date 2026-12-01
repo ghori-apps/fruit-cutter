@@ -182,7 +182,7 @@ class AudioManager {
   }
 
   void playButtonClick() {
-    _playSfx('audio/button_click.ogg', volumeMultiplier: 0.8);
+    _playSfx('audio/click.ogg', volumeMultiplier: 0.8);
   }
 
   void playTick() {
@@ -190,7 +190,7 @@ class AudioManager {
   }
 
   void playSwoosh() {
-    _playSfx('audio/swish-1.ogg', volumeMultiplier: 0.6);
+    _playSfx('audio/swooshOut.ogg', volumeMultiplier: 0.6);
   }
 
   void dispose() {

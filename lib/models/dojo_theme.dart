@@ -46,7 +46,6 @@ class DojoTheme {
       wallBoardColor: Color(0xFFA0522D),
       accentColor: Color(0xFFFFB300),
       ambientLightColor: Color(0x66FFB300),
-      backgroundImage: 'assets/images/background.png',
       isDefaultUnlocked: true,
     ),
     DojoTheme(

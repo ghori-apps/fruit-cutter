@@ -1,0 +1,5 @@
+# app-ads.txt for BladeForge Studio
+# Host this file at the root of your developer website domain (e.g., https://bladeforgestudio.com/app-ads.txt)
+# Replace pub-XXXXXXXXXXXXXXXX with your actual Google AdMob Publisher ID from AdMob Console.
+
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

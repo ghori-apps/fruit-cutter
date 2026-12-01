@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
+import '../../ads/ad_service.dart';
 import '../../services/audio_manager.dart';
 import '../../services/storage_service.dart';
 import '../theme/app_theme.dart';
@@ -134,7 +136,43 @@ class _SettingsDialogState extends State<SettingsDialog> {
               },
             ),
 
-            const SizedBox(height: 24),
+            const Divider(color: Colors.white10, height: 20),
+
+            // Legal & Privacy Controls
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              children: [
+                TextButton.icon(
+                  onPressed: () => _openExternalUrl(AppLinks.privacyUrl),
+                  icon: const Icon(Icons.privacy_tip_outlined, size: 16, color: Colors.white70),
+                  label: Text('Privacy Policy', style: AppTheme.bodyStyle(fontSize: 12, color: Colors.white70)),
+                ),
+                TextButton.icon(
+                  onPressed: () => _openExternalUrl(AppLinks.termsUrl),
+                  icon: const Icon(Icons.description_outlined, size: 16, color: Colors.white70),
+                  label: Text('Terms', style: AppTheme.bodyStyle(fontSize: 12, color: Colors.white70)),
+                ),
+              ],
+            ),
+            if (AdService.isPrivacyOptionsRequired)
+              TextButton.icon(
+                onPressed: () async {
+                  await AdService.showPrivacyOptionsForm();
+                  if (mounted) setState(() {});
+                },
+                icon: const Icon(Icons.tune_rounded, size: 16, color: Color(0xFFFFD700)),
+                label: Text(
+                  'Privacy & Ad Choices',
+                  style: AppTheme.bodyStyle(fontSize: 12, color: const Color(0xFFFFD700)),
+                ),
+              ),
+
+            Text(
+              'Fruit Cutter v1.0.0 · BladeForge Studio',
+              style: AppTheme.bodyStyle(fontSize: 11, color: Colors.white38),
+            ),
+
+            const SizedBox(height: 16),
 
             // Close Button
             SizedBox(
@@ -158,6 +196,15 @@ class _SettingsDialogState extends State<SettingsDialog> {
         ),
       ),
     );
+  }
+
+  Future<void> _openExternalUrl(String rawUrl) async {
+    widget.audioManager.playButtonClick();
+    final uri = Uri.tryParse(rawUrl);
+    if (uri == null) return;
+    try {
+      await launchUrl(uri, mode: LaunchMode.externalApplication);
+    } catch (_) {}
   }
 
   Widget _buildToggleRow({

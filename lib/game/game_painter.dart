@@ -518,6 +518,7 @@ class GamePainter extends CustomPainter {
       final textSpan = TextSpan(
         text: ft.text,
         style: TextStyle(
+          fontFamily: 'Baloo',
           color: ft.color.withValues(alpha: ftOpacity),
           fontSize: max(10.0, ft.fontSize * ft.scale),
           fontWeight: FontWeight.w900,
@@ -556,7 +557,14 @@ class GamePainter extends CustomPainter {
   }) {
     final textSpan = TextSpan(
       text: text,
-      style: TextStyle(fontSize: max(8.0, fontSize)),
+      style: TextStyle(
+        fontSize: max(8.0, fontSize),
+        fontFamilyFallback: const [
+          'Segoe UI Emoji',
+          'Apple Color Emoji',
+          'Noto Color Emoji',
+        ],
+      ),
     );
     final textPainter = TextPainter(
       text: textSpan,
