@@ -1,5 +1,5 @@
-# app-ads.txt for BladeForge Studio
-# Host this file at the root of your developer website domain (e.g., https://bladeforgestudio.com/app-ads.txt)
+# app-ads.txt for App Studio Apps
+# Host this file at the root of your developer website domain (e.g., https://ghori-apps.github.io/fruit-cutter/app-ads.txt or custom domain root)
 # Replace pub-XXXXXXXXXXXXXXXX with your actual Google AdMob Publisher ID from AdMob Console.
 
 google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

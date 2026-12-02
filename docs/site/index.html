@@ -7,21 +7,23 @@
   <meta name="title" content="Fruit Cutter: Dojo Slice — Fast Arcade Slicing &amp; Zen Action Game">
   <meta name="description" content="Swipe to slice juicy fruits, dodge bombs, and trigger Freeze, Frenzy &amp; Double Score combos! Infinite Adventure levels, 60s Arcade Frenzy &amp; Zen Mode — 100% offline.">
   <meta name="keywords" content="fruit cutter, slice fruit game, arcade fruit game, katana slash, offline arcade game, zen fruit game, combo slice">
-  <meta name="author" content="BladeForge Studio">
+  <meta name="author" content="App Studio Apps">
   <meta name="theme-color" content="#FF6D00">
-  <link rel="canonical" href="https://bladeforgestudio.com">
+  <link rel="icon" type="image/png" href="assets/icon_512.png">
+  <link rel="canonical" href="https://ghori-apps.github.io/fruit-cutter/">
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://bladeforgestudio.com/">
+  <meta property="og:url" content="https://ghori-apps.github.io/fruit-cutter/">
   <meta property="og:title" content="Fruit Cutter: Dojo Slice — Fast Arcade Slicing &amp; Zen Action Game">
   <meta property="og:description" content="Swipe to slice juicy fruits! Infinite Adventure levels, 60s Arcade Frenzy, Zen Dojo, 6 custom blades &amp; 5 dojo themes. Play offline with zero energy timers.">
-  <meta property="og:image" content="https://bladeforgestudio.com/assets/feature_graphic_1024x500.png">
+  <meta property="og:image" content="https://ghori-apps.github.io/fruit-cutter/assets/feature_graphic_1024x500.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:title" content="Fruit Cutter: Dojo Slice — Fast Arcade Slicing &amp; Zen Action Game">
   <meta property="twitter:description" content="Swipe to slice juicy fruits! Infinite Adventure levels, 60s Arcade Frenzy &amp; Zen Dojo — playable 100% offline.">
+  <meta property="twitter:image" content="https://ghori-apps.github.io/fruit-cutter/assets/feature_graphic_1024x500.png">
 
   <!-- Schema.org Structured Data for Google Search SEO -->
   <script type="application/ld+json">
@@ -39,8 +41,8 @@
     },
     "author": {
       "@type": "Organization",
-      "name": "BladeForge Studio",
-      "url": "https://bladeforgestudio.com"
+      "name": "App Studio Apps",
+      "email": "appstudiodev25@gmail.com"
     },
     "description": "Fast, juicy katana fruit-slicing arcade game featuring Adventure levels, 60s Arcade Frenzy, relaxing Zen mode, 6 glowing blades, and 5 scenic dojo boards."
   }
@@ -48,29 +50,28 @@
 
   <style>
     :root {
-      --bg: #120E18;
-      --card: #1E1728;
-      --ink: #F8FAFC;
-      --muted: #94A3B8;
-      --border: #33264A;
-      --gold: #FFD700;
-      --orange: #FF6D00;
-      --red: #FF1744;
-      --cyan: #00E5FF;
+      --bg: #0b0f17;
+      --card: #151d2c;
+      --ink: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #1f2d42;
+      --gold: #ffd700;
+      --orange: #ff6d00;
+      --red: #ff1744;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.6;
     }
     header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(30, 23, 40, 0.92);
+      background: rgba(21, 29, 44, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
       padding: 1rem 1.5rem;
@@ -90,8 +91,13 @@
       gap: 0.75rem;
       color: var(--gold);
       font-weight: 900;
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       text-decoration: none;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
     }
     nav a {
       color: var(--muted);
@@ -99,7 +105,7 @@
       margin-left: 1.5rem;
       font-weight: 600;
     }
-    nav a:hover { color: var(--gold); }
+    nav a:hover { color: var(--orange); }
     .hero {
       max-width: 1040px;
       margin: 4rem auto 2.5rem;
@@ -132,7 +138,7 @@
       max-width: 680px;
       margin: 0 auto 2rem;
       color: var(--muted);
-      font-size: 1.18rem;
+      font-size: 1.15rem;
     }
     .cta-row {
       display: flex;
@@ -187,7 +193,7 @@
       padding: 1.8rem;
     }
     .card h3 {
-      color: var(--gold);
+      color: var(--orange);
       margin: 0 0 0.6rem;
       font-size: 1.25rem;
     }
@@ -213,7 +219,10 @@
 <body>
   <header>
     <div class="wrap">
-      <a href="index.html" class="brand">🍉 Fruit Cutter: Dojo Slice</a>
+      <a href="index.html" class="brand">
+        <img src="assets/icon_512.png" alt="Fruit Cutter Icon">
+        <span>Fruit Cutter: Dojo Slice</span>
+      </a>
       <nav>
         <a href="#features">Features</a>
         <a href="privacy.html">Privacy</a>
@@ -235,7 +244,7 @@
     </section>
 
     <section class="banner-box">
-      <img src="../store/assets/feature_graphic_1024x500.png" alt="Fruit Cutter: Dojo Slice Feature Banner" width="1024" height="500">
+      <img src="assets/feature_graphic_1024x500.png" alt="Fruit Cutter: Dojo Slice Feature Banner" width="1024" height="500">
     </section>
 
     <section class="grid" id="features">
@@ -267,7 +276,7 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 BladeForge Studio. All rights reserved.</p>
+    <p>&copy; 2026 App Studio Apps. All rights reserved.</p>
     <p>
       <a href="privacy.html">Privacy Policy</a> ·
       <a href="terms.html">Terms of Service</a> ·

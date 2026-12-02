@@ -28,9 +28,11 @@
   `Sharpen your katana! Slice juicy fruits, chain 3+ fruit combos, trigger Freeze & Frenzy power-ups, and unlock 6 glowing blades — 100% offline with zero energy timers.` (167 / 170 chars)
 - **Keywords (Max 100 chars, no spaces):**
   `fruit,cutter,slice,slash,katana,blade,dojo,arcade,zen,juice,combo,offline,watermelon,chop,reflex` (96 / 100 chars)
-- **Support URL:** `https://bladeforgestudio.com/support.html`
-- **Marketing URL:** `https://bladeforgestudio.com`
-- **Privacy Policy URL:** `https://bladeforgestudio.com/privacy.html`
+- **Support URL:** `https://ghori-apps.github.io/fruit-cutter/support.html`
+- **Marketing URL:** `https://ghori-apps.github.io/fruit-cutter/`
+- **Privacy Policy URL:** `https://ghori-apps.github.io/fruit-cutter/privacy.html`
+- **Support Email:** `appstudiodev25@gmail.com`
+- **Developer Name:** `App Studio Apps`
 
 ---
 

@@ -6,15 +6,15 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 class AppLinks {
   static const String privacyUrl = String.fromEnvironment(
     'PRIVACY_URL',
-    defaultValue: 'https://bladeforgestudio.com/privacy.html',
+    defaultValue: 'https://ghori-apps.github.io/fruit-cutter/privacy.html',
   );
   static const String termsUrl = String.fromEnvironment(
     'TERMS_URL',
-    defaultValue: 'https://bladeforgestudio.com/terms.html',
+    defaultValue: 'https://ghori-apps.github.io/fruit-cutter/terms.html',
   );
   static const String supportUrl = String.fromEnvironment(
     'SUPPORT_URL',
-    defaultValue: 'https://bladeforgestudio.com/support.html',
+    defaultValue: 'https://ghori-apps.github.io/fruit-cutter/support.html',
   );
 }
 

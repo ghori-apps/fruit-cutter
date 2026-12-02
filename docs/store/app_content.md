@@ -5,7 +5,7 @@ Verified answers for **Policy and programs > App content** for **Fruit Cutter: D
 ---
 
 ## 1. Privacy Policy
-- **URL:** `https://bladeforgestudio.com/privacy.html`
+- **URL:** `https://ghori-apps.github.io/fruit-cutter/privacy.html` *(or your DigitalOcean/custom host URL where `docs/site/privacy.html` is uploaded)*
 
 ## 2. Ads
 - **Does your app contain ads?** **Yes, my app contains ads.**
@@ -16,7 +16,7 @@ Verified answers for **Policy and programs > App content** for **Fruit Cutter: D
 - *Notes:* Zero login or account credentials required. All three modes and the Dojo & Blades Shop are accessible immediately.
 
 ## 4. Content Rating (IARC)
-- **Email:** `support@bladeforgestudio.com`
+- **Email:** `appstudiodev25@gmail.com`
 - **Category:** Game
 - **Violence:** Mild/Cartoon Bombs only (no blood, gore, or realistic violence — slicing stylized fruits). Answer **No** to realistic/human violence.
 - **Fear / Horror / Sexuality / Gambling / Profanity / Drugs:** **No** to all.
@@ -34,7 +34,7 @@ Verified answers for **Policy and programs > App content** for **Fruit Cutter: D
 - **Does your app collect or share required user data?** **Yes** (solely via Google Mobile Ads SDK for advertising/analytics/fraud prevention).
 - **Encrypted in transit?** **Yes** (HTTPS/TLS via Google Mobile Ads).
 - **Data deletion provided?** **Yes**
-  - *Data deletion URL:* `https://bladeforgestudio.com/privacy.html#data-deletion`
+  - *Data deletion URL:* `https://ghori-apps.github.io/fruit-cutter/privacy.html#data-deletion`
 - **Data Types Breakdown:**
   - **Device or other IDs:** Collected = Yes, Shared = Yes (AdMob Advertising ID), Purposes = Advertising or marketing, Fraud prevention.
   - **App Activity / Diagnostics:** Collected = Yes (AdMob SDK diagnostics), Shared = Yes, Purposes = Analytics & App functionality.

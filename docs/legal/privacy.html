@@ -1,152 +1,305 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — Fruit Cutter: Dojo Slice | BladeForge Studio</title>
-  <style>
-    :root {
-      --bg: #120E18;
-      --card: #1E1728;
-      --ink: #F8FAFC;
-      --muted: #94A3B8;
-      --border: #2F2442;
-      --accent: #FF6D00;
-      --gold: #FFD700;
-    }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.65;
-    }
-    header {
-      background: var(--card);
-      border-bottom: 1px solid var(--border);
-      padding: 1.25rem 1.5rem;
-    }
-    .nav-wrap {
-      max-width: 840px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-    .brand {
-      color: var(--gold);
-      font-weight: 800;
-      font-size: 1.25rem;
-      text-decoration: none;
-    }
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      margin-left: 1.25rem;
-      font-weight: 600;
-    }
-    nav a:hover, nav a.active { color: var(--accent); }
-    main {
-      max-width: 840px;
-      margin: 2.5rem auto;
-      padding: 0 1.25rem;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 2.25rem;
-    }
-    h1, h2, h3 { color: var(--gold); }
-    h1 { margin-top: 0; }
-    h2 {
-      border-top: 1px solid var(--border);
-      padding-top: 1.25rem;
-      margin-top: 2rem;
-      font-size: 1.3rem;
-    }
-    a { color: #38BDF8; }
-    .note {
-      background: rgba(255, 109, 0, 0.12);
-      border-left: 4px solid var(--accent);
-      padding: 1rem 1.25rem;
-      border-radius: 0 8px 8px 0;
-      margin: 1.25rem 0;
-    }
-    footer {
-      text-align: center;
-      color: var(--muted);
-      padding: 2.5rem 1rem;
-      border-top: 1px solid var(--border);
-      font-size: 0.9rem;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Fruit Cutter: Dojo Slice</title>
+    <style>
+        :root {
+            --primary: #ff6d00;
+            --primary-hover: #ffd700;
+            --bg: #0b0f17;
+            --surface: #151d2c;
+            --surface-border: #1f2d42;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --accent-tag: #1e293b;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.7;
+            margin: 0;
+            padding: 32px 16px;
+        }
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            background: var(--surface);
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid var(--surface-border);
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.4);
+        }
+        h1 {
+            color: var(--primary);
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .app-meta {
+            display: inline-block;
+            background: var(--accent-tag);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            color: #cbd5e1;
+            margin-bottom: 12px;
+        }
+        .last-updated {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 28px;
+            border-bottom: 1px solid var(--surface-border);
+            padding-bottom: 16px;
+        }
+        h2 {
+            color: var(--text-main);
+            font-size: 1.3rem;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        h2::before {
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 1.1em;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+        p, li {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+        }
+        ul {
+            padding-left: 24px;
+            margin-top: 8px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        strong {
+            color: var(--text-main);
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        a:hover {
+            color: var(--primary-hover);
+            text-decoration: underline;
+        }
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 16px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.92rem;
+        }
+        th, td {
+            text-align: left;
+            padding: 12px 14px;
+            border: 1px solid var(--surface-border);
+            vertical-align: top;
+        }
+        th {
+            background-color: #101726;
+            color: var(--text-main);
+        }
+        td {
+            color: var(--text-muted);
+        }
+        .highlight-box {
+            background-color: #111a2e;
+            border-left: 4px solid var(--primary);
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+        .highlight-box p {
+            margin: 0;
+            color: #cbd5e1;
+        }
+        .contact-box {
+            background: #101826;
+            border: 1px solid var(--surface-border);
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 28px;
+        }
+        code {
+            background: #1e293b;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.88em;
+            color: #e2e8f0;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <div class="nav-wrap">
-      <a href="index.html" class="brand">🍉 Fruit Cutter: Dojo Slice</a>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="privacy.html" class="active">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="support.html">Support</a>
-      </nav>
+
+<div class="container">
+    <h1>Privacy Policy</h1>
+    <div class="app-meta">Application: Fruit Cutter: Dojo Slice (Package: com.bladeforge.fruitcutter)</div>
+    <div class="last-updated">
+        <strong>Effective Date:</strong> December 2, 2026 &nbsp;|&nbsp;
+        <strong>Last Updated:</strong> December 2, 2026 &nbsp;|&nbsp;
+        <a href="terms.html">Terms of Service</a>
     </div>
-  </header>
 
-  <main>
-    <article class="card">
-      <h1>Privacy Policy</h1>
-      <p style="color: var(--muted);">Effective Date: December 1, 2026 · BladeForge Studio</p>
+    <p>
+        Welcome to <strong>Fruit Cutter: Dojo Slice</strong> ("we", "our", or "us"), provided and operated by <strong>App Studio Apps</strong>. We are committed to safeguarding your privacy and ensuring complete transparency about how data is handled when you play our mobile game on Google Play and iOS.
+    </p>
 
-      <div class="note">
-        <strong>Privacy Summary:</strong> Fruit Cutter: Dojo Slice does not require login or account registration. Your level progress, coins, high scores, and blade/dojo unlocks are stored locally on your own device.
-      </div>
+    <h2>1. Information We Collect</h2>
+    <p>We believe in minimal data collection. <strong>Fruit Cutter: Dojo Slice</strong> is built to run primarily offline using private on-device storage (`SharedPreferences`) for all your game progress, high scores, and unlocks. Information is handled in the following categories:</p>
 
-      <h2>1. Information We Do Not Collect</h2>
-      <p>BladeForge Studio does not operate player account servers and never collects or sells personal identity data such as:</p>
-      <ul>
-        <li>Your name, phone number, or physical address</li>
-        <li>Your contacts, photos, camera, microphone, or precise GPS location</li>
-        <li>Your email address (unless you voluntarily email customer support)</li>
-      </ul>
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Data Category</th>
+                    <th>Specific Information</th>
+                    <th>How It Is Stored / Processed</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Gameplay Progress &amp; Inventory</strong></td>
+                    <td>Unlocked Adventure levels, level star ratings, Arcade Frenzy and Zen Master high scores, virtual coin balance, and unlocked blade skins &amp; dojo themes.</td>
+                    <td>Stored 100% locally on your device inside private application storage. Never transmitted to external servers.</td>
+                </tr>
+                <tr>
+                    <td><strong>Game Settings &amp; Preferences</strong></td>
+                    <td>Background music (BGM) toggle/volume, sound effects (SFX) toggle/volume, and haptic vibration preference.</td>
+                    <td>Stored strictly on-device.</td>
+                </tr>
+                <tr>
+                    <td><strong>Technical &amp; Device Data</strong></td>
+                    <td>Operating system version, device model, language settings, network connectivity status, and approximate IP-based region (country/region level).</td>
+                    <td>Processed automatically by Google Mobile Ads SDK for ad delivery, connectivity checks, and fraud prevention when internet access is available.</td>
+                </tr>
+                <tr>
+                    <td><strong>Advertising Identifiers</strong></td>
+                    <td>Google Advertising ID (GAID / AD_ID) or Apple IDFA (where applicable).</td>
+                    <td>Used by Google AdMob for banner and infrequent interstitial ad delivery, frequency capping, and compliance subject to your consent choices (UMP / GDPR / CCPA).</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 
-      <h2>2. Data Stored Locally on Your Device</h2>
-      <p>Your gameplay data is saved locally in your device's private application storage (`SharedPreferences`):</p>
-      <ul>
-        <li>Unlocked Adventure levels, earned star ratings, and Arcade/Zen high scores</li>
-        <li>Virtual coin balance, unlocked blades, and dojo themes</li>
-        <li>Audio volume, SFX, and haptic feedback preferences</li>
-      </ul>
+    <h2>2. Android Permissions Declared &amp; Purpose</h2>
+    <p>In strict accordance with Google Play Developer Policy, every permission requested by <strong>Fruit Cutter: Dojo Slice</strong> corresponds directly to an actual in-game feature:</p>
+    <ul>
+        <li><strong>android.permission.INTERNET:</strong> Required to fetch consent configuration via Google UMP, serve ads via Google AdMob, load display font assets if needed, and open external legal links (Privacy Policy / Terms of Service) from the in-game Settings menu. Gameplay itself works 100% offline.</li>
+        <li><strong>android.permission.ACCESS_NETWORK_STATE:</strong> Used automatically to detect whether an active network connection is available before initiating ad or consent requests.</li>
+        <li><strong>android.permission.VIBRATE:</strong> Used strictly to deliver optional tactile haptic vibrations when slicing fruits, triggering combos, exploding bombs, or tapping UI buttons. Can be disabled at any time in <em>Settings &gt; Haptic Feedback</em>.</li>
+        <li><strong>com.google.android.gms.permission.AD_ID (and AdServices permissions):</strong> Required by the Google Mobile Ads SDK on Android 13+ for ad measurement, frequency capping, and invalid-traffic protection.</li>
+    </ul>
+    <div class="highlight-box">
+        <p><strong>Zero Sensitive Permissions &amp; Scoped Storage:</strong> Our game does <strong>NOT</strong> request or access Camera, Microphone, GPS Location, Contacts, Notifications, Photos/Gallery, or External Storage (`READ_EXTERNAL_STORAGE`, `READ_MEDIA_IMAGES`, `WRITE_EXTERNAL_STORAGE`).</p>
+    </div>
 
-      <h2>3. Third-Party Advertising (Google AdMob & UMP)</h2>
-      <p>Fruit Cutter: Dojo Slice displays banner and infrequent interstitial ads served by <strong>Google AdMob</strong> to keep the game 100% free:</p>
-      <ul>
-        <li>In regions governed by GDPR, UK GDPR, or US state privacy laws, Google's User Messaging Platform (UMP) consent prompt is shown before ad initialization. You may review or change consent choices anytime via <em>Settings &gt; Privacy &amp; Ad Choices</em> (where applicable).</li>
-        <li>AdMob may process device identifiers (Android Advertising ID / iOS IDFA), coarse IP-based region, and diagnostic events for ad delivery, frequency capping, and fraud prevention.</li>
-        <li>Learn more at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising &amp; Privacy</a>.</li>
-      </ul>
+    <h2>3. How We Use Information</h2>
+    <p>We process data solely for the following purposes:</p>
+    <ul>
+        <li>To save and restore your local Adventure level progress, stars, high scores, coins, and unlocked blades/dojos on your device.</li>
+        <li>To preserve your audio (music/SFX) and haptic vibration preferences across game sessions.</li>
+        <li>To display banner and frequency-capped interstitial advertisements (via Google AdMob) so the game remains 100% free to play without energy timers or paywalls.</li>
+        <li>To request and honor regional privacy consent choices (GDPR / EEA / UK / US state laws) via Google's User Messaging Platform (UMP).</li>
+        <li>To respond to user inquiries when you voluntarily email our support team.</li>
+    </ul>
 
-      <h2 id="data-deletion">4. Data Deletion &amp; User Control</h2>
-      <p>Because all save progress lives locally on your device, you have instant, full control over data deletion:</p>
-      <ul>
-        <li><strong>Uninstall or Clear Storage:</strong> Uninstalling the app or clearing app storage in Android/iOS settings permanently erases all local progress, scores, and preferences.</li>
-        <li><strong>Reset Advertising ID:</strong> You can reset or delete your Android Advertising ID anytime under <em>Android Settings &gt; Google &gt; Ads</em>.</li>
-      </ul>
+    <h2>4. Third-Party Services and SDK Disclosures</h2>
+    <p>Our game integrates trusted third-party packages and SDKs. Each provider processes data independently under its own privacy policy:</p>
+    <ul>
+        <li><strong>Google AdMob (Google Mobile Ads SDK):</strong> Displays banner ads (on Game Over) and cooldown-gated interstitial ads. Enforces age-appropriate <code>MaxAdContentRating.pg</code>. AdMob may process device identifiers, IP address, and ad interaction metrics.
+            <br>Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy &amp; Terms</a> | <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google Uses Data in Advertising</a>
+        </li>
+        <li><strong>Google User Messaging Platform (UMP):</strong> Presents GDPR / EEA / UK / US privacy consent dialogs before ads initialize, and allows you to update choices at any time via <em>Settings &gt; Privacy &amp; Ad Choices</em>.</li>
+        <li><strong>Google Play Services:</strong> Provides core Android runtime compatibility and store distribution services.</li>
+        <li><strong>Google Fonts:</strong> Supports game typography rendering (`Baloo 2` and `Outfit`).</li>
+    </ul>
 
-      <h2>5. Children's Privacy</h2>
-      <p>Fruit Cutter: Dojo Slice is designed for players aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13 (or under 16 in the EEA). Ad requests strictly enforce <code>MaxAdContentRating.pg</code>.</p>
+    <h2>5. Data Sharing &amp; Sale of Information</h2>
+    <p>
+        <strong>We do NOT sell, rent, lease, or trade your personal information or gameplay data to any third party.</strong> All game progress and inventory stay exclusively on your device. Data shared with Google AdMob is limited to automated technical and advertising identifiers strictly required for ad delivery, measurement, and fraud prevention.
+    </p>
 
-      <h2>6. Contact Us</h2>
-      <p>For privacy questions or data deletion inquiries, contact <strong>BladeForge Studio</strong> at <a href="mailto:support@bladeforgestudio.com">support@bladeforgestudio.com</a>.</p>
-    </article>
-  </main>
+    <h2 id="data-deletion">6. User Accounts &amp; Data Deletion Instructions</h2>
+    <p>
+        <strong>No Account Required:</strong> Fruit Cutter: Dojo Slice does not require login, registration, email sign-up, or social authentication. You can play all game modes immediately without an account.
+    </p>
+    <p>You have full, instant control over all local game data and advertising identifiers:</p>
+    <ul>
+        <li><strong>Deleting In-Game Progress &amp; Local Data:</strong> Erase all saved levels, stars, coins, high scores, and unlocked items permanently by going to Android: <em>Settings &gt; Apps &gt; Fruit Cutter &gt; Storage &gt; Clear Data</em>, or by uninstalling the game from your device.</li>
+        <li><strong>Managing Ad Consent:</strong> Where regional privacy regulations apply, open the in-game <em>Settings (gear icon) &gt; Privacy &amp; Ad Choices</em> to update or withdraw your consent at any time.</li>
+        <li><strong>Resetting or Deleting Google Advertising ID:</strong> On Android, go to: <em>Settings &gt; Google &gt; Ads &gt; Delete Advertising ID</em> (or <em>Reset Advertising ID</em>).</li>
+        <li><strong>Direct Data Inquiries:</strong> Contact us anytime at <a href="mailto:appstudiodev25@gmail.com">appstudiodev25@gmail.com</a>.</li>
+    </ul>
 
-  <footer>
-    &copy; 2026 BladeForge Studio. All rights reserved.
-  </footer>
+    <h2>7. GDPR Compliance (EEA and UK Users)</h2>
+    <p>If you reside in the European Economic Area (EEA) or the United Kingdom, you are protected under the General Data Protection Regulation (GDPR):</p>
+    <ul>
+        <li><strong>Right of Access &amp; Portability:</strong> All gameplay saves live directly in your local device storage.</li>
+        <li><strong>Right to Erasure:</strong> You may permanently delete all local game data by clearing app storage or uninstalling the game.</li>
+        <li><strong>Consent Management:</strong> We use Google's certified Consent Management Platform (UMP SDK) compliant with IAB TCF v2.2. You can grant, modify, or withdraw advertising consent at any time.</li>
+        <li><strong>Legal Basis:</strong> Core offline gameplay runs locally without server processing; advertising data is processed based on your explicit consent or legitimate interest where permitted by law.</li>
+    </ul>
+
+    <h2>8. CCPA / CPRA Compliance (California &amp; U.S. State Residents)</h2>
+    <p>Under the California Consumer Privacy Act (CCPA / CPRA) and similar U.S. state laws:</p>
+    <ul>
+        <li>You have the right to know what categories of data (advertising identifiers and technical diagnostics via AdMob) are processed.</li>
+        <li>You have the right to request deletion or opt out of personalized / cross-context advertising via in-game consent options or your device's Ads privacy settings.</li>
+        <li><strong>We do not sell personal information for monetary consideration</strong> and will never discriminate against you for exercising privacy rights.</li>
+    </ul>
+
+    <h2>9. Children’s Privacy (COPPA Compliance)</h2>
+    <p>
+        Fruit Cutter: Dojo Slice is designed for general audiences aged <strong>13 and older</strong> (or 16+ in the EEA/UK) and is <strong>not directed toward children under 13</strong>. We do not knowingly collect personal information from children under 13, and our ad configuration enforces <code>MaxAdContentRating.pg</code>. If you are a parent or guardian and believe your child has submitted personal data (for example via support email), please contact <a href="mailto:appstudiodev25@gmail.com">appstudiodev25@gmail.com</a> and we will immediately remove it.
+    </p>
+
+    <h2>10. Data Security Measures</h2>
+    <p>
+        All third-party network communications (AdMob, UMP consent, and external legal links) occur over encrypted <strong>HTTPS / TLS</strong> connections. Because your game progress and coin inventory remain strictly inside the operating system's sandboxed private app storage, external applications cannot read your game data.
+    </p>
+
+    <h2>11. Data Retention</h2>
+    <p>
+        Local gameplay data remains on your device only for as long as the game is installed. Support emails sent to us are kept only as long as reasonably necessary to resolve your request. Advertising and diagnostic telemetry processed by Google AdMob is retained according to Google's standard retention policies.
+    </p>
+
+    <h2>12. Changes to This Privacy Policy</h2>
+    <p>
+        We may update this Privacy Policy periodically to reflect game updates, SDK updates, or changes in Google Play Developer Program Policies. Updates will be reflected by updating the "Last Updated" date at the top of this page. Continued use of the game after changes constitutes acceptance of the updated policy.
+    </p>
+
+    <h2>13. Governing Law</h2>
+    <p>
+        This Privacy Policy is governed by applicable consumer protection and data privacy laws relevant to digital mobile software distributions on Google Play and Apple App Store.
+    </p>
+
+    <h2>14. Contact Us</h2>
+    <div class="contact-box">
+        <p>If you have any questions, privacy requests, or suggestions regarding this Privacy Policy, please contact us:</p>
+        <p><strong>App Developer:</strong> App Studio Apps</p>
+        <p><strong>Application:</strong> Fruit Cutter: Dojo Slice (<code>com.bladeforge.fruitcutter</code>)</p>
+        <p><strong>Support Email:</strong> <a href="mailto:appstudiodev25@gmail.com">appstudiodev25@gmail.com</a></p>
+    </div>
+</div>
+
 </body>
 </html>

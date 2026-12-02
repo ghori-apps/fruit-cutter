@@ -168,7 +168,7 @@ class _SettingsDialogState extends State<SettingsDialog> {
               ),
 
             Text(
-              'Fruit Cutter v1.0.0 · BladeForge Studio',
+              'Fruit Cutter v1.0.0 · App Studio Apps',
               style: AppTheme.bodyStyle(fontSize: 11, color: Colors.white38),
             ),
 
